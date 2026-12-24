@@ -1,0 +1,31 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: #0f101a;
+  font-family: system-ui, sans-serif;
+}
+
+canvas { width: min(100%, 1100px); aspect-ratio: 55 / 34; touch-action: none; }
+
+.bar { display: flex; flex-wrap: wrap; gap: 12px; padding: 8px; }
+
+button, label {
+  font: inherit;
+  color: #f3d6bd;
+  background: rgba(255, 255, 255, .06);
+  border: 1px solid rgba(243, 214, 189, .25);
+  border-radius: 999px;
+  padding: 10px 22px;
+  cursor: pointer;
+  transition: background .25s;
+}
+
+button:hover, label:hover { background: rgba(243, 214, 189, .18); }
+button:focus-visible, label:focus-within { outline: 2px solid #f3d6bd; }
+input { position: absolute; opacity: 0; width: 1px; }
